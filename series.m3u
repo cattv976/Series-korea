@@ -1,5 +1,36 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP1
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/51ef4dfc646a2ba364be8811/51ef4dfc646a2ba364be8811438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP2
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/dba3b77b08090af941b40419/dba3b77b08090af941b40419438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP3
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/55dece3c95d3cd836146fa1e/55dece3c95d3cd836146fa1e438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP4
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/0b0bd766aae53ef2a9c09c04/0b0bd766aae53ef2a9c09c04438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP5
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/bace60eeacec179f2c706c4c/bace60eeacec179f2c706c4c438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP6
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/90dc961d109a94ed309ae3ca/90dc961d109a94ed309ae3ca438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP7
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP8
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP9
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP10
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP11
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Nine-to-Six-2026-เมื่อหัวใจเริ่มทำงาน-300x450.jpg" group-title="Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน", EP12
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+
 #EXTINF:-1 tvg-logo="https://www.serieday-z.com/wp-content/uploads/2026/10/Make-Me-Tingle-2026-187x269.jpg" group-title="Make Me Tremble เสียวนัก เดี๋ยวรักเข้าให้ (2026)", EP1
 #EXTVLCOPT:http-referer=https://www.serieday-z.com/
 https://main.24playerhd.com/newplaylist/a01075cdfc75c2846eb4981a/a01075cdfc75c2846eb4981a.m3u8
@@ -31,42 +62,42 @@ https://main.24playerhd.com/newplaylist/7327e16f79d110d751e28464/7327e16f79d110d
 #EXTVLCOPT:http-referer=https://www.serieday-z.com/
 https://main.24playerhd.com/newplaylist/45e6a67d5ded757988912cdf/45e6a67d5ded757988912cdf.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP1
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/d3350ca28c98b8cde88f98dd/d3350ca28c98b8cde88f98dd438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP2
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/9154384ea9cb995655b4d27e/9154384ea9cb995655b4d27e438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP3
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/c990e7c1cbf4709e1e9b244c/c990e7c1cbf4709e1e9b244c438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP4
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/4b8dfc036d83683a0a65a2c6/4b8dfc036d83683a0a65a2c6438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP5
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/4f139a150b6468553efcf153/4f139a150b6468553efcf153438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP6
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/1f895286cd77c0c05abcb2b9/1f895286cd77c0c05abcb2b9438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP7
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/5a520fc8870d6959c36ffd57/5a520fc8870d6959c36ffd57438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP8
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/199e3ac143a7cfe27b754674/199e3ac143a7cfe27b754674438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP9
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/d3350ca28c98b8cde88f98dd/d3350ca28c98b8cde88f98dd438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP10
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/d7bb3a611a9629e048908326/d7bb3a611a9629e048908326438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP11
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/eca3c53aff072e89b09f742b/eca3c53aff072e89b09f742b438.m3u8
-#EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/The-Apartment-Job-2026-187x269.jpg" group-title="The Apartment Job (2026) ท่านประธานกำมะลอ", EP12
-#EXTVLCOPT:http-referer=https://www.seriedays.com/
-https://main.24playerhd.com/m3u8/627a34d7d98989cb703e2d46/627a34d7d98989cb703e2d46438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP1
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/a4e9ce2b57a8ec0778d5acf4/a4e9ce2b57a8ec0778d5acf4438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP2
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/337707469db54e3cfc648073/337707469db54e3cfc648073438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP3
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/b1580b274499c27c7762ec36/b1580b274499c27c7762ec36438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP4
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/27ac57939a030a0483991c78/27ac57939a030a0483991c78438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP5
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/defa4e98301c638f790fba46/defa4e98301c638f790fba46438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP6
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/e4dfad19e556599d6bf071db/e4dfad19e556599d6bf071db438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP7
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/f01ee393f6fa10ae0ae1432f/f01ee393f6fa10ae0ae1432f438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP8
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/51b84a09fff0308a2e9362ba/51b84a09fff0308a2e9362ba438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP9
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/9d37c85534cf3c8b8e9431e6/9d37c85534cf3c8b8e9431e6438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP10
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/c9082601565ec67536d811b6/c9082601565ec67536d811b6438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP11
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/3722d6b25dce6acb1e1c9a4e/3722d6b25dce6acb1e1c9a4e438.m3u8
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/10/Between-Steps-2026-ก้าวรักทีละนิด-300x450.jpg" group-title="Between Steps (2026) ก้าวรักทีละนิด", EP12
+#EXTVLCOPT:http-referer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/75bf1ab9508ba638158a3d57/75bf1ab9508ba638158a3d57438.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg" group-title=" Love in Sync (2026) ใจเชื่อมรัก", EP1
 #EXTVLCOPT:http-referer=https://www.seriedays.com/
@@ -123,41 +154,6 @@ https://main.24playerhd.com/m3u8/e7722667fff7182096005dec/e7722667fff7182096005d
 #EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/06/Agent-Kim-Reactivated-2026-187x269.jpg" group-title="Agent Kim Reactivated สายลับคิมกลับมาแล้ว (2026)", EP10
 #EXTVLCOPT:http-referer=https://www.seriedays.com/
 https://main.24playerhd.com/m3u8/5d12f806289f13865bfa6c71/5d12f806289f13865bfa6c71438.m3u8
-
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP1
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/kLa8OKv28R/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP2
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/I2tXgfSvp/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP3
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/XDVg97DV4/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP4
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/8Ll7Mbs6JN/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP5
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/gojP1thDER/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP6
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/7TzwEFtOLY/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP7
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/uCCT2u99cI/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP8
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/1oFaICqJ60/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP9
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/waNk97lkIq/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP10
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-https://series-cdn.team-indy.net:8443/vod/MVfstGWm8c/video.mp4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP11
-#EXTVLCOPT:http-referer=https://seriesindy.com/
-#EXTINF:-1 tvg-logo="https://seriesindy.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-TH-225x300.jpg" group-title="Doctor on the Edge หมอติดเกาะรักติดเธอ (2026)", EP12
-#EXTVLCOPT:http-referer=https://seriesindy.com/
 
 #EXTINF:-1 tvg-logo="https://www.seriedays.com/wp-content/uploads/2026/06/See-You-at-Work-Tomorrow-2026-187x269.jpg" group-title=" See You at Work Tomorrow! เจอกันที่ออฟฟิศพรุ่งนี้นะ! (2026)", EP1
 #EXTVLCOPT:http-referer=https://www.seriedays.com/
